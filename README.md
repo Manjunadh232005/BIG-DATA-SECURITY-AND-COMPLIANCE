@@ -1,5 +1,5 @@
 # BIG-DATA-SECURITY-AND-COMPLIANCE
-##Designing a Secure and Compliant Big Data Framework
+## Designing a Secure and Compliant Big Data Framework
 
 ## 📝 Objective:
 To design a framework that ensures secure data handling and compliance with data protection regulations like GDPR and HIPAA within a Big Data system. This task focuses on demonstrating how to handle data responsibly, protect user privacy, and enforce regulatory rules across a data pipeline.
