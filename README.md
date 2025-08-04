@@ -1,4 +1,17 @@
 # BIG-DATA-SECURITY-AND-COMPLIANCE
+👨‍💼 Company Name : CODTECH IT SOLUTIONS
+
+🧑‍🎓 Intern Name : K MANJUNADH
+
+🆔 Internship ID : CT06DH1187
+
+🌐 Domain : BIG DATA
+
+📅 Duration : 6 WEEKS
+
+👨‍🏫 Mentor : NEELA SANTHOSH
+
+PROJECT DESCRIPTION
 ## Designing a Secure and Compliant Big Data Framework
 
 ## 📝 Objective:
